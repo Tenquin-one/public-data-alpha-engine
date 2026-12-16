@@ -3,44 +3,44 @@
   "namespace": "airport_friction",
   "sources": {
     "kac_process_time_v1": {
-      "content_hash": "9a5385fa2835f6e2eb677433b1f77ca87f0c58fb43b60c93583372e63c162277",
-      "source_timestamp": "2026-12-17T02:00:00+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "533861b49e9b17cab42157b6b3ed037f79ea6f5c8f158e970034f990e498f45f",
+      "source_timestamp": "2026-12-17T02:15:00+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_process_time_v2": {
-      "content_hash": "9a5385fa2835f6e2eb677433b1f77ca87f0c58fb43b60c93583372e63c162277",
-      "source_timestamp": "2026-12-17T02:00:00+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "533861b49e9b17cab42157b6b3ed037f79ea6f5c8f158e970034f990e498f45f",
+      "source_timestamp": "2026-12-17T02:15:00+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_congestion_v1": {
-      "content_hash": "85146fa9e3ef7f9c23fede1a5006d6271b27733cf919ba789ae52cf975213398",
-      "source_timestamp": "2026-12-17T02:00:00+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "be5f2f5b8af8520178cbedca3f1b164e7227d1c46aa775757d45fecd38b4ea15",
+      "source_timestamp": "2026-12-17T02:15:00+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_congestion_v2": {
-      "content_hash": "85146fa9e3ef7f9c23fede1a5006d6271b27733cf919ba789ae52cf975213398",
-      "source_timestamp": "2026-12-17T02:00:00+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "be5f2f5b8af8520178cbedca3f1b164e7227d1c46aa775757d45fecd38b4ea15",
+      "source_timestamp": "2026-12-17T02:15:00+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_parking": {
-      "content_hash": "777fba261bd2a7b1080b8f3550a2e14ec37f7658ad3242970334873042fa4f20",
-      "source_timestamp": "2026-12-17T02:01:03+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "73415bd11a2ef2cd820f0f5d68818246e140291051ccce0de9a9b964b8715aad",
+      "source_timestamp": "2026-12-17T02:16:04+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_parking_congestion": {
-      "content_hash": "3c21a5e0883a3acf93e3e66a5c6ca9df7a9d969d8b95d701747a33203e70059c",
-      "source_timestamp": "2026-12-17T02:01:03+09:00",
-      "collected_at": "2026-12-16T17:01:55.466197+00:00",
+      "content_hash": "db9766e630c68c2b7fa70b21df1b0e05d820952afe1477ca633d9a827f389850",
+      "source_timestamp": "2026-12-17T02:16:04+09:00",
+      "collected_at": "2026-12-16T17:16:18.575060+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
@@ -158,10 +158,10 @@
     }
   },
   "storage": {
-    "total_new_gzip_bytes": 88822563
+    "total_new_gzip_bytes": 88826042
   },
-  "updated_at": "2026-12-16T17:01:55.466197+00:00",
-  "last_run_id": "20261216T170155Z-a3b26506",
+  "updated_at": "2026-12-16T17:16:18.575060+00:00",
+  "last_run_id": "20261216T171618Z-aad3a65d",
   "last_status": "PARTIAL",
   "last_mode": "LIVE",
   "last_trigger_source": "external_cron_job_org",
@@ -169,20 +169,27 @@
     "schedule": {
       "status": "OK",
       "cadence_seconds": 900,
-      "previous_run_at": "2026-12-16T16:46:21.074625+00:00",
-      "elapsed_seconds": 934,
-      "late_by_seconds": 34,
+      "previous_run_at": "2026-12-16T17:01:55.466197+00:00",
+      "elapsed_seconds": 863,
+      "late_by_seconds": 0,
       "missed_intervals": 0
     },
-    "source_gaps": [],
+    "source_gaps": [
+      {
+        "source_id": "kac_flight_PUS",
+        "status": "STALE",
+        "age_seconds": 2694,
+        "cadence_seconds": 900
+      }
+    ],
     "requests": {
-      "total_retries": 3,
-      "max_latency_ms": 17865,
-      "missing_sections": 14
+      "total_retries": 2,
+      "max_latency_ms": 17971,
+      "missing_sections": 50
     },
     "storage": {
-      "new_gzip_bytes": 8809,
-      "cumulative_new_gzip_bytes": 88822563,
+      "new_gzip_bytes": 3479,
+      "cumulative_new_gzip_bytes": 88826042,
       "migration_threshold_bytes": 500000000,
       "status": "OK"
     },
