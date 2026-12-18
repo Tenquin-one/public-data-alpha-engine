@@ -3,44 +3,44 @@
   "namespace": "airport_friction",
   "sources": {
     "kac_process_time_v1": {
-      "content_hash": "034c911c0c0ac70fc071e5943f9a08c114c20ad809e109e41db457c30024a480",
-      "source_timestamp": "2026-12-18T23:45:00+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "15c7415843c36a51e9c1638ecedc44f85d433c4508af025b09f6f05770331edb",
+      "source_timestamp": "2026-12-19T00:00:00+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_process_time_v2": {
-      "content_hash": "034c911c0c0ac70fc071e5943f9a08c114c20ad809e109e41db457c30024a480",
-      "source_timestamp": "2026-12-18T23:45:00+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "15c7415843c36a51e9c1638ecedc44f85d433c4508af025b09f6f05770331edb",
+      "source_timestamp": "2026-12-19T00:00:00+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_congestion_v1": {
-      "content_hash": "f6a3aa6fbc5e0ef95138ba67f7b70d037deffb97bbc013b45740a49831856583",
-      "source_timestamp": "2026-12-18T23:45:00+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "bec265f3e623a992955046ada396fb816ea24bab6130cc63ccbeec460ec12602",
+      "source_timestamp": "2026-12-19T00:00:00+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_congestion_v2": {
-      "content_hash": "f6a3aa6fbc5e0ef95138ba67f7b70d037deffb97bbc013b45740a49831856583",
-      "source_timestamp": "2026-12-18T23:45:00+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "bec265f3e623a992955046ada396fb816ea24bab6130cc63ccbeec460ec12602",
+      "source_timestamp": "2026-12-19T00:00:00+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_parking": {
-      "content_hash": "c2b1c3d78a4c8450d8836ce275181ddc3e93a3e76964a152bb73d25bfb25153c",
-      "source_timestamp": "2026-12-18T23:46:04+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "d5e64af0f47e47db3094da95f828d4e6c36d15fbbac2cc798d33167f8a85f066",
+      "source_timestamp": "2026-12-19T00:01:03+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
     "kac_parking_congestion": {
-      "content_hash": "c6bc3f33d6ec7eda99a2a41bb288db92a0f140bc2ac4e68568ef4fd89321a2f3",
-      "source_timestamp": "2026-12-18T23:46:04+09:00",
-      "collected_at": "2026-12-18T14:46:12.688626+00:00",
+      "content_hash": "b348dce83242c0f8ffd3688e5a0ff23dd249bb137a26cc857bf3d6e120e11311",
+      "source_timestamp": "2026-12-19T00:01:03+09:00",
+      "collected_at": "2026-12-18T15:01:22.774227+00:00",
       "status": "OK",
       "cadence_seconds": 900
     },
@@ -158,10 +158,10 @@
     }
   },
   "storage": {
-    "total_new_gzip_bytes": 90178907
+    "total_new_gzip_bytes": 90182292
   },
-  "updated_at": "2026-12-18T14:46:12.688626+00:00",
-  "last_run_id": "20261218T144612Z-65908e9d",
+  "updated_at": "2026-12-18T15:01:22.774227+00:00",
+  "last_run_id": "20261218T150122Z-1d1880c4",
   "last_status": "PARTIAL",
   "last_mode": "LIVE",
   "last_trigger_source": "external_cron_job_org",
@@ -169,20 +169,51 @@
     "schedule": {
       "status": "OK",
       "cadence_seconds": 900,
-      "previous_run_at": "2026-12-18T14:31:55.259056+00:00",
-      "elapsed_seconds": 857,
-      "late_by_seconds": 0,
+      "previous_run_at": "2026-12-18T14:46:12.688626+00:00",
+      "elapsed_seconds": 910,
+      "late_by_seconds": 10,
       "missed_intervals": 0
     },
-    "source_gaps": [],
+    "source_gaps": [
+      {
+        "source_id": "kac_flight_PUS",
+        "status": "STALE",
+        "age_seconds": 2715,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJU",
+        "status": "STALE",
+        "age_seconds": 2715,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_PUS",
+        "status": "STALE",
+        "age_seconds": 2715,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJJ",
+        "status": "STALE",
+        "age_seconds": 2715,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_TAE",
+        "status": "STALE",
+        "age_seconds": 2715,
+        "cadence_seconds": 900
+      }
+    ],
     "requests": {
-      "total_retries": 3,
-      "max_latency_ms": 18328,
-      "missing_sections": 35
+      "total_retries": 2,
+      "max_latency_ms": 18639,
+      "missing_sections": 50
     },
     "storage": {
-      "new_gzip_bytes": 3608,
-      "cumulative_new_gzip_bytes": 90178907,
+      "new_gzip_bytes": 3385,
+      "cumulative_new_gzip_bytes": 90182292,
       "migration_threshold_bytes": 500000000,
       "status": "OK"
     },
