@@ -1,0 +1,2218 @@
+{
+  "schema_version": 1,
+  "normalized_schema_version": "airport-friction-0.1",
+  "namespace": "airport_friction",
+  "collector_id": "airport_friction_v0_1",
+  "run_id": "20261222T063145Z-307308ba",
+  "status": "PARTIAL",
+  "mode": "LIVE",
+  "trigger_source": "external_cron_job_org",
+  "collected_at": "2026-12-22T06:31:45.630490+00:00",
+  "source_observations": [
+    {
+      "source_id": "kac_process_time_v1",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:30:00+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/airport-process-time/v1?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP",
+        "CJU"
+      ],
+      "content_hash": "9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce",
+      "raw_member": "payloads/kac-process-time-v1-9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce.xml.gz",
+      "raw_uncompressed_bytes": 2085,
+      "raw_gzip_bytes": 425,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 908,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-process-time-v1-9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_process_time_v2",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:30:00+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/airport-process-time/v2?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "PUS",
+        "CJJ",
+        "TAE"
+      ],
+      "content_hash": "9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce",
+      "raw_member": "payloads/kac-process-time-v2-9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce.xml.gz",
+      "raw_uncompressed_bytes": 2085,
+      "raw_gzip_bytes": 425,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 698,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-process-time-v2-9be56a3361a3b73a13e514855e7815d6216b8a3aad28daa038747477335c51ce.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_congestion_v1",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:30:00+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/airport-congestion/v1?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP",
+        "CJU"
+      ],
+      "content_hash": "6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf",
+      "raw_member": "payloads/kac-congestion-v1-6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf.xml.gz",
+      "raw_uncompressed_bytes": 1513,
+      "raw_gzip_bytes": 321,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 715,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-congestion-v1-6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_congestion_v2",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:30:00+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/airport-congestion/v2?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "PUS",
+        "CJJ",
+        "TAE"
+      ],
+      "content_hash": "6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf",
+      "raw_member": "payloads/kac-congestion-v2-6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf.xml.gz",
+      "raw_uncompressed_bytes": 1513,
+      "raw_gzip_bytes": 321,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 701,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-congestion-v2-6da02c7a9f04f22a5ae2d70ccc63bbacfd6c76c313d60cf7634d1af9f840decf.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_parking",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:31:04+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/parking-realtime-status/info?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP",
+        "CJU",
+        "PUS",
+        "CJJ",
+        "TAE"
+      ],
+      "content_hash": "045baac26ecab5e4ff5d056c4abd00cb761c3ee0d01ffbb06ed6ce832bbfefe8",
+      "raw_member": "payloads/kac-parking-045baac26ecab5e4ff5d056c4abd00cb761c3ee0d01ffbb06ed6ce832bbfefe8.xml.gz",
+      "raw_uncompressed_bytes": 12182,
+      "raw_gzip_bytes": 1156,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 654,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-parking-045baac26ecab5e4ff5d056c4abd00cb761c3ee0d01ffbb06ed6ce832bbfefe8.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_parking_congestion",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:31:04+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/parking-congestion/info?pageNo=1&numOfRows=100&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP",
+        "CJU",
+        "PUS",
+        "CJJ",
+        "TAE"
+      ],
+      "content_hash": "8a4eee0e1ff0ef657fd46ec143937e00a431ce803f19a5cc35e3c1411f61e97a",
+      "raw_member": "payloads/kac-parking-congestion-8a4eee0e1ff0ef657fd46ec143937e00a431ce803f19a5cc35e3c1411f61e97a.xml.gz",
+      "raw_uncompressed_bytes": 13510,
+      "raw_gzip_bytes": 1119,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 751,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-parking-congestion-8a4eee0e1ff0ef657fd46ec143937e00a431ce803f19a5cc35e3c1411f61e97a.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_flight_GMP",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:31:08+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/flight-status/depart?pageNo=1&numOfRows=100&searchday=20261222&from_time=1431&to_time=1631&airport_code=GMP&line=D&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "searchday": "20261222",
+        "from_time": "1431",
+        "to_time": "1631",
+        "airport_code": "GMP",
+        "line": "D",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP"
+      ],
+      "content_hash": "5b14a4f1211ce954d37f140ae0ba59d6795946cceeef0dcf9231e16a634596a1",
+      "raw_member": "payloads/kac-flight-gmp-5b14a4f1211ce954d37f140ae0ba59d6795946cceeef0dcf9231e16a634596a1.xml.gz",
+      "raw_uncompressed_bytes": 17333,
+      "raw_gzip_bytes": 1242,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1230,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-flight-gmp-5b14a4f1211ce954d37f140ae0ba59d6795946cceeef0dcf9231e16a634596a1.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_flight_CJU",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:31:09+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/flight-status/depart?pageNo=1&numOfRows=100&searchday=20261222&from_time=1431&to_time=1631&airport_code=CJU&line=D&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "searchday": "20261222",
+        "from_time": "1431",
+        "to_time": "1631",
+        "airport_code": "CJU",
+        "line": "D",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "CJU"
+      ],
+      "content_hash": "968acbe71e9d4deef8312e5d41b9e717d618d775bdc9eea85ac8127dac7c6c3c",
+      "raw_member": "payloads/kac-flight-cju-968acbe71e9d4deef8312e5d41b9e717d618d775bdc9eea85ac8127dac7c6c3c.xml.gz",
+      "raw_uncompressed_bytes": 27314,
+      "raw_gzip_bytes": 1668,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1547,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-flight-cju-968acbe71e9d4deef8312e5d41b9e717d618d775bdc9eea85ac8127dac7c6c3c.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_flight_PUS",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-status/depart?pageNo=1&numOfRows=100&searchday=20261222&from_time=1431&to_time=1631&airport_code=PUS&line=D&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "searchday": "20261222",
+        "from_time": "1431",
+        "to_time": "1631",
+        "airport_code": "PUS",
+        "line": "D",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "PUS"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "fgenTime",
+        "flightid",
+        "scheduledatetime"
+      ],
+      "http_status": null,
+      "latency_ms": 17833,
+      "retries": 1,
+      "error": "The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kac_flight_CJJ",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:32:08+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/flight-status/depart?pageNo=1&numOfRows=100&searchday=20261222&from_time=1431&to_time=1631&airport_code=CJJ&line=D&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "searchday": "20261222",
+        "from_time": "1431",
+        "to_time": "1631",
+        "airport_code": "CJJ",
+        "line": "D",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "CJJ"
+      ],
+      "content_hash": "4137c7601e9075f8c2a15430709de71676f0a8e87fc9eddb3e083818e25f5bed",
+      "raw_member": "payloads/kac-flight-cjj-4137c7601e9075f8c2a15430709de71676f0a8e87fc9eddb3e083818e25f5bed.xml.gz",
+      "raw_uncompressed_bytes": 1828,
+      "raw_gzip_bytes": 560,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1122,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-flight-cjj-4137c7601e9075f8c2a15430709de71676f0a8e87fc9eddb3e083818e25f5bed.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_flight_TAE",
+      "provider": "Korea Airports Corporation",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T15:32:05+09:00",
+      "source_url": "https://apis.data.go.kr/B551178/flight-status/depart?pageNo=1&numOfRows=100&searchday=20261222&from_time=1431&to_time=1631&airport_code=TAE&line=D&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "searchday": "20261222",
+        "from_time": "1431",
+        "to_time": "1631",
+        "airport_code": "TAE",
+        "line": "D",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "TAE"
+      ],
+      "content_hash": "2b71e490c5ae2ff69b7823d6fbfaab368da561b0901e89c41d8cddc8c9d43a5c",
+      "raw_member": "payloads/kac-flight-tae-2b71e490c5ae2ff69b7823d6fbfaab368da561b0901e89c41d8cddc8c9d43a5c.xml.gz",
+      "raw_uncompressed_bytes": 1817,
+      "raw_gzip_bytes": 536,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 861,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kac-flight-tae-2b71e490c5ae2ff69b7823d6fbfaab368da561b0901e89c41d8cddc8c9d43a5c.xml.gz"
+      ]
+    },
+    {
+      "source_id": "kac_flight_schedule_GMP",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-schedule/dom?pageNo=1&numOfRows=100&schDate=20261222&schDeptCityCode=GMP&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "schDate": "20261222",
+        "schDeptCityCode": "GMP",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "GMP"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "domesticNum",
+        "domesticStartTime",
+        "domesticArrivalTime",
+        "startcityCode",
+        "arrivalcityCode",
+        "domesticStdate",
+        "domesticEddate"
+      ],
+      "http_status": 200,
+      "latency_ms": 18136,
+      "retries": 1,
+      "error": "The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kac_flight_schedule_CJU",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-schedule/dom?pageNo=1&numOfRows=100&schDate=20261222&schDeptCityCode=CJU&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "schDate": "20261222",
+        "schDeptCityCode": "CJU",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "CJU"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "domesticNum",
+        "domesticStartTime",
+        "domesticArrivalTime",
+        "startcityCode",
+        "arrivalcityCode",
+        "domesticStdate",
+        "domesticEddate"
+      ],
+      "http_status": 200,
+      "latency_ms": 17595,
+      "retries": 1,
+      "error": "The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kac_flight_schedule_PUS",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-schedule/dom?pageNo=1&numOfRows=100&schDate=20261222&schDeptCityCode=PUS&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "schDate": "20261222",
+        "schDeptCityCode": "PUS",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "PUS"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "domesticNum",
+        "domesticStartTime",
+        "domesticArrivalTime",
+        "startcityCode",
+        "arrivalcityCode",
+        "domesticStdate",
+        "domesticEddate"
+      ],
+      "http_status": null,
+      "latency_ms": 0,
+      "retries": 0,
+      "error": "KAC circuit open after 2 consecutive transport failures; last error: The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kac_flight_schedule_CJJ",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-schedule/dom?pageNo=1&numOfRows=100&schDate=20261222&schDeptCityCode=CJJ&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "schDate": "20261222",
+        "schDeptCityCode": "CJJ",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "CJJ"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "domesticNum",
+        "domesticStartTime",
+        "domesticArrivalTime",
+        "startcityCode",
+        "arrivalcityCode",
+        "domesticStdate",
+        "domesticEddate"
+      ],
+      "http_status": null,
+      "latency_ms": 0,
+      "retries": 0,
+      "error": "KAC circuit open after 2 consecutive transport failures; last error: The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kac_flight_schedule_TAE",
+      "provider": "Korea Airports Corporation",
+      "status": "ERROR",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apis.data.go.kr/B551178/flight-schedule/dom?pageNo=1&numOfRows=100&schDate=20261222&schDeptCityCode=TAE&type=xml&serviceKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "schDate": "20261222",
+        "schDeptCityCode": "TAE",
+        "type": "xml",
+        "serviceKey": "REDACTED"
+      },
+      "airports": [
+        "TAE"
+      ],
+      "content_hash": null,
+      "raw_member": null,
+      "raw_uncompressed_bytes": 0,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [
+        "domesticNum",
+        "domesticStartTime",
+        "domesticArrivalTime",
+        "startcityCode",
+        "arrivalcityCode",
+        "domesticStdate",
+        "domesticEddate"
+      ],
+      "http_status": null,
+      "latency_ms": 0,
+      "retries": 0,
+      "error": "KAC circuit open after 2 consecutive transport failures; last error: The read operation timed out",
+      "raw_members": null
+    },
+    {
+      "source_id": "kma_metar_GMP",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "DUPLICATE",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T06:00:00+00:00",
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmIwxxmService/getMetar?pageNo=1&numOfRows=10&dataType=JSON&icao=RKSS&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "dataType": "JSON",
+        "icao": "RKSS",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "GMP"
+      ],
+      "content_hash": "671f707e94c12eda873306e8281b80855d888211f66444d9fca70a410cdbb78c",
+      "raw_member": null,
+      "raw_uncompressed_bytes": 3541,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 2072,
+      "retries": 0,
+      "error": null,
+      "raw_members": null
+    },
+    {
+      "source_id": "kma_metar_CJU",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "DUPLICATE",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T06:00:00+00:00",
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmIwxxmService/getMetar?pageNo=1&numOfRows=10&dataType=JSON&icao=RKPC&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "dataType": "JSON",
+        "icao": "RKPC",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "CJU"
+      ],
+      "content_hash": "784a72fe83b2dba0fc32c1321908728b05376ca53ab9fef8030b16917e20dc17",
+      "raw_member": null,
+      "raw_uncompressed_bytes": 3340,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1965,
+      "retries": 0,
+      "error": null,
+      "raw_members": null
+    },
+    {
+      "source_id": "kma_metar_PUS",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T06:00:00+00:00",
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmIwxxmService/getMetar?pageNo=1&numOfRows=10&dataType=JSON&icao=RKPK&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "dataType": "JSON",
+        "icao": "RKPK",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "PUS"
+      ],
+      "content_hash": "ed6bb0cb21bc1c7848e7230207b8063e8b6d5ad77d329c7c6c5973c4651dce58",
+      "raw_member": "payloads/kma-metar-pus-ed6bb0cb21bc1c7848e7230207b8063e8b6d5ad77d329c7c6c5973c4651dce58.json.gz",
+      "raw_uncompressed_bytes": 2644,
+      "raw_gzip_bytes": 1147,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1402,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kma-metar-pus-ed6bb0cb21bc1c7848e7230207b8063e8b6d5ad77d329c7c6c5973c4651dce58.json.gz"
+      ]
+    },
+    {
+      "source_id": "kma_metar_CJJ",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T06:00:00+00:00",
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmIwxxmService/getMetar?pageNo=1&numOfRows=10&dataType=JSON&icao=RKTU&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "dataType": "JSON",
+        "icao": "RKTU",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "CJJ"
+      ],
+      "content_hash": "4302868c5239253b8b44b55b83c980f1562214ff39d4bbc682b7209687409687",
+      "raw_member": "payloads/kma-metar-cjj-4302868c5239253b8b44b55b83c980f1562214ff39d4bbc682b7209687409687.json.gz",
+      "raw_uncompressed_bytes": 3345,
+      "raw_gzip_bytes": 1303,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1320,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kma-metar-cjj-4302868c5239253b8b44b55b83c980f1562214ff39d4bbc682b7209687409687.json.gz"
+      ]
+    },
+    {
+      "source_id": "kma_metar_TAE",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "OK",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": "2026-12-22T06:00:00+00:00",
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmIwxxmService/getMetar?pageNo=1&numOfRows=10&dataType=JSON&icao=RKTN&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "dataType": "JSON",
+        "icao": "RKTN",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "TAE"
+      ],
+      "content_hash": "0df3436c2a0fbad4f0dd9370e1be3ba6e2aff293e03d04c0a07c3c3f37706e70",
+      "raw_member": "payloads/kma-metar-tae-0df3436c2a0fbad4f0dd9370e1be3ba6e2aff293e03d04c0a07c3c3f37706e70.json.gz",
+      "raw_uncompressed_bytes": 2644,
+      "raw_gzip_bytes": 1146,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 1885,
+      "retries": 0,
+      "error": null,
+      "raw_members": [
+        "payloads/kma-metar-tae-0df3436c2a0fbad4f0dd9370e1be3ba6e2aff293e03d04c0a07c3c3f37706e70.json.gz"
+      ]
+    },
+    {
+      "source_id": "kma_airport_warning",
+      "provider": "Korea Meteorological Administration API Hub",
+      "status": "DUPLICATE",
+      "collected_at": "2026-12-22T06:31:45.630490+00:00",
+      "source_timestamp": null,
+      "source_url": "https://apihub.kma.go.kr/api/typ02/openApi/AmmService/getWarning?pageNo=1&numOfRows=100&dataType=JSON&authKey=REDACTED",
+      "query_params": {
+        "pageNo": "1",
+        "numOfRows": "100",
+        "dataType": "JSON",
+        "authKey": "REDACTED"
+      },
+      "airports": [
+        "GMP",
+        "CJU",
+        "PUS",
+        "CJJ",
+        "TAE"
+      ],
+      "content_hash": "b334cfd585b1eef567b9afe78817622aab8e3761d568adf819951aa4333c60dc",
+      "raw_member": null,
+      "raw_uncompressed_bytes": 65,
+      "raw_gzip_bytes": 0,
+      "missing_sections": [],
+      "http_status": 200,
+      "latency_ms": 790,
+      "retries": 0,
+      "error": null,
+      "raw_members": null
+    }
+  ],
+  "normalized_records": [
+    {
+      "schema_version": "airport-friction-0.1",
+      "timestamp": "2026-12-22T06:31:45.630490+00:00",
+      "airport": {
+        "iata": "GMP",
+        "icao": "RKSS",
+        "name_ko": "김포",
+        "name_en": "Gimpo"
+      },
+      "friction": {
+        "checkin": {
+          "to_identity_seconds": 1663,
+          "to_identity_level": 1
+        },
+        "identity": {
+          "to_security_seconds": 202,
+          "to_security_level": 2
+        },
+        "security": {
+          "to_boarding_seconds": 180,
+          "to_boarding_level": 1
+        },
+        "boarding": {
+          "to_departure_seconds": 1207,
+          "to_departure_level": null,
+          "level_reason": "KAC congestion publishes three stages; no fourth-stage congestion level"
+        },
+        "provider_stage_d_seconds": 1207,
+        "provider_stage_d_mapping": "boarding_to_aircraft_departure",
+        "total_seconds": 2045,
+        "overall_level": 1,
+        "operating": true
+      },
+      "departures_30m": 6,
+      "delayed_departures_30m": 0,
+      "cancelled_departures_30m": 0,
+      "timetable_departures_30m": 0,
+      "timetable_minus_live_departures_30m": -6,
+      "departure_window": {
+        "start": "2026-12-22T15:31:45.630490+09:00",
+        "end": "2026-12-22T16:01:45.630490+09:00"
+      },
+      "flights_in_requested_window": [
+        {
+          "flight_id": "LJ6421",
+          "scheduled_at": "2026-12-22T14:35:00+09:00",
+          "estimated_at": "2026-12-22T15:19:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013566816"
+        },
+        {
+          "flight_id": "7C125",
+          "scheduled_at": "2026-12-22T14:35:00+09:00",
+          "estimated_at": "2026-12-22T14:58:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013566106"
+        },
+        {
+          "flight_id": "KE1141",
+          "scheduled_at": "2026-12-22T14:35:00+09:00",
+          "estimated_at": "2026-12-22T14:52:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013540030"
+        },
+        {
+          "flight_id": "XU2595",
+          "scheduled_at": "2026-12-22T14:40:00+09:00",
+          "estimated_at": "2026-12-22T14:46:00+09:00",
+          "status": "출발",
+          "destination_iata": "HIN",
+          "destination_name": "진주/사천",
+          "source_flight_id": "0000000000000013456998"
+        },
+        {
+          "flight_id": "ZE215",
+          "scheduled_at": "2026-12-22T14:40:00+09:00",
+          "estimated_at": "2026-12-22T15:02:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013418217"
+        },
+        {
+          "flight_id": "TW925",
+          "scheduled_at": "2026-12-22T14:50:00+09:00",
+          "estimated_at": "2026-12-22T15:04:00+09:00",
+          "status": "출발",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013384777"
+        },
+        {
+          "flight_id": "BX8423",
+          "scheduled_at": "2026-12-22T15:05:00+09:00",
+          "estimated_at": "2026-12-22T15:27:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013391839"
+        },
+        {
+          "flight_id": "KE1833",
+          "scheduled_at": "2026-12-22T15:05:00+09:00",
+          "estimated_at": "2026-12-22T15:22:00+09:00",
+          "status": "출발",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013578446"
+        },
+        {
+          "flight_id": "ZE275",
+          "scheduled_at": "2026-12-22T15:10:00+09:00",
+          "estimated_at": "2026-12-22T15:10:00+09:00",
+          "status": "지연",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013420847"
+        },
+        {
+          "flight_id": "BX8051",
+          "scheduled_at": "2026-12-22T15:20:00+09:00",
+          "estimated_at": "2026-12-22T15:20:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013388427"
+        },
+        {
+          "flight_id": "KE1359",
+          "scheduled_at": "2026-12-22T15:20:00+09:00",
+          "estimated_at": "2026-12-22T15:20:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013526920"
+        },
+        {
+          "flight_id": "TW721",
+          "scheduled_at": "2026-12-22T15:40:00+09:00",
+          "estimated_at": "2026-12-22T15:40:00+09:00",
+          "status": "탑승중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013369281"
+        },
+        {
+          "flight_id": "7C129",
+          "scheduled_at": "2026-12-22T15:40:00+09:00",
+          "estimated_at": "2026-12-22T15:40:00+09:00",
+          "status": "탑승중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013435571"
+        },
+        {
+          "flight_id": "ZE217",
+          "scheduled_at": "2026-12-22T15:45:00+09:00",
+          "estimated_at": "2026-12-22T15:45:00+09:00",
+          "status": "탑승중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013418387"
+        },
+        {
+          "flight_id": "KE1907",
+          "scheduled_at": "2026-12-22T15:45:00+09:00",
+          "estimated_at": "2026-12-22T15:45:00+09:00",
+          "status": "탑승중",
+          "destination_iata": "KWJ",
+          "destination_name": "광주",
+          "source_flight_id": "0000000000000013549322"
+        },
+        {
+          "flight_id": "LJ6435",
+          "scheduled_at": "2026-12-22T15:45:00+09:00",
+          "estimated_at": "2026-12-22T15:45:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013490633"
+        },
+        {
+          "flight_id": "KE1143",
+          "scheduled_at": "2026-12-22T15:55:00+09:00",
+          "estimated_at": "2026-12-22T15:55:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013575228"
+        },
+        {
+          "flight_id": "7C131",
+          "scheduled_at": "2026-12-22T16:05:00+09:00",
+          "estimated_at": "2026-12-22T16:05:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013435879"
+        },
+        {
+          "flight_id": "LJ6285",
+          "scheduled_at": "2026-12-22T16:15:00+09:00",
+          "estimated_at": "2026-12-22T16:15:00+09:00",
+          "status": "지연",
+          "destination_iata": "HIN",
+          "destination_name": "진주/사천",
+          "source_flight_id": "0000000000000013489105"
+        },
+        {
+          "flight_id": "KE1149",
+          "scheduled_at": "2026-12-22T16:15:00+09:00",
+          "estimated_at": "2026-12-22T16:15:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013466199"
+        },
+        {
+          "flight_id": "KE1157",
+          "scheduled_at": "2026-12-22T16:25:00+09:00",
+          "estimated_at": "2026-12-22T16:25:00+09:00",
+          "status": "지연",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013469285"
+        },
+        {
+          "flight_id": "KE1917",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "RSU",
+          "destination_name": "여수",
+          "source_flight_id": "0000000000000013570589"
+        }
+      ],
+      "schedule_in_departure_window": [],
+      "parking": {
+        "capacity": 5915,
+        "occupied": 5310,
+        "available": 605,
+        "occupancy_ratio": 0.897718,
+        "facilities": [
+          {
+            "name": "국내선 제1주차장",
+            "occupied": 2279,
+            "capacity": 2279,
+            "entries": 1475,
+            "exits": 768
+          },
+          {
+            "name": "국내선 제2주차장",
+            "occupied": 1289,
+            "capacity": 1733,
+            "entries": 853,
+            "exits": 380
+          },
+          {
+            "name": "국제선 주차빌딩",
+            "occupied": 448,
+            "capacity": 567,
+            "entries": 542,
+            "exits": 425
+          },
+          {
+            "name": "국제선 지하",
+            "occupied": 557,
+            "capacity": 599,
+            "entries": 415,
+            "exits": 236
+          },
+          {
+            "name": "화물청사",
+            "occupied": 737,
+            "capacity": 737,
+            "entries": 2523,
+            "exits": 1844
+          }
+        ],
+        "provider_congestion": {
+          "capacity": 5915,
+          "occupied": 5310,
+          "facilities": [
+            {
+              "name": "국내선 제1주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 2279,
+              "capacity": 2279
+            },
+            {
+              "name": "국내선 제2주차장",
+              "provider_level": "원활",
+              "provider_degree_raw": "74.38%",
+              "provider_degree_percent": 74.38,
+              "occupied": 1289,
+              "capacity": 1733
+            },
+            {
+              "name": "국제선 주차빌딩",
+              "provider_level": "원활",
+              "provider_degree_raw": "79.01%",
+              "provider_degree_percent": 79.01,
+              "occupied": 448,
+              "capacity": 567
+            },
+            {
+              "name": "국제선 지하",
+              "provider_level": "혼잡",
+              "provider_degree_raw": "92.99%",
+              "provider_degree_percent": 92.99,
+              "occupied": 557,
+              "capacity": 599
+            },
+            {
+              "name": "화물청사",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 737,
+              "capacity": 737
+            }
+          ]
+        },
+        "realtime_minus_congestion_occupied": 0
+      },
+      "weather": {
+        "observed_at": "2026-12-22T06:00:00+00:00",
+        "metar": null,
+        "temperature_c": 8.0,
+        "dewpoint_c": -3.0,
+        "qnh_hpa": 1028.0,
+        "wind_direction_deg": 230.0,
+        "wind_speed": 5.0,
+        "wind_gust": null,
+        "visibility_m": 10000.0,
+        "present_weather": null
+      },
+      "weather_warnings": [],
+      "calendar": {
+        "local_date": "2026-12-22",
+        "weekday_iso": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "is_holiday": false,
+        "holiday_name": null,
+        "season": "winter",
+        "holiday_calendar_version": "kr-official-2026-v1"
+      },
+      "source_timestamps": {
+        "process_time": "2026-12-22T15:30:00+09:00",
+        "congestion": "2026-12-22T15:30:00+09:00",
+        "parking": "2026-12-22T15:31:03+09:00",
+        "parking_congestion": "2026-12-22T15:31:03+09:00",
+        "flight_status": "2026-12-22T15:31:08+09:00",
+        "weather": "2026-12-22T06:00:00+00:00"
+      },
+      "source_status": {
+        "process_time": "OK",
+        "congestion": "OK",
+        "flight_status": "OK",
+        "flight_schedule": "ERROR",
+        "parking": "OK",
+        "parking_congestion": "OK",
+        "weather": "DUPLICATE",
+        "weather_warning": "DUPLICATE"
+      },
+      "missing_sections": [
+        "flight_schedule"
+      ],
+      "quality_status": "PARTIAL",
+      "record_hash": "0c1fe92350aec605e4983bf35af1fb2816b2bd2e93bf00cac57e73d3eeb9f38b"
+    },
+    {
+      "schema_version": "airport-friction-0.1",
+      "timestamp": "2026-12-22T06:31:45.630490+00:00",
+      "airport": {
+        "iata": "CJU",
+        "icao": "RKPC",
+        "name_ko": "제주",
+        "name_en": "Jeju"
+      },
+      "friction": {
+        "checkin": {
+          "to_identity_seconds": 861,
+          "to_identity_level": 1
+        },
+        "identity": {
+          "to_security_seconds": 117,
+          "to_security_level": 1
+        },
+        "security": {
+          "to_boarding_seconds": 300,
+          "to_boarding_level": 1
+        },
+        "boarding": {
+          "to_departure_seconds": 1731,
+          "to_departure_level": null,
+          "level_reason": "KAC congestion publishes three stages; no fourth-stage congestion level"
+        },
+        "provider_stage_d_seconds": 1731,
+        "provider_stage_d_mapping": "boarding_to_aircraft_departure",
+        "total_seconds": 1278,
+        "overall_level": 2,
+        "operating": true
+      },
+      "departures_30m": 7,
+      "delayed_departures_30m": 4,
+      "cancelled_departures_30m": 0,
+      "timetable_departures_30m": 0,
+      "timetable_minus_live_departures_30m": -7,
+      "departure_window": {
+        "start": "2026-12-22T15:31:45.630490+09:00",
+        "end": "2026-12-22T16:01:45.630490+09:00"
+      },
+      "flights_in_requested_window": [
+        {
+          "flight_id": "KE1722",
+          "scheduled_at": "2026-12-22T14:35:00+09:00",
+          "estimated_at": "2026-12-22T14:47:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJJ",
+          "destination_name": "청주",
+          "source_flight_id": "0000000000000013334287"
+        },
+        {
+          "flight_id": "7C702",
+          "scheduled_at": "2026-12-22T14:40:00+09:00",
+          "estimated_at": "2026-12-22T15:02:00+09:00",
+          "status": "출발",
+          "destination_iata": "TAE",
+          "destination_name": "대구",
+          "source_flight_id": "0000000000000013451811"
+        },
+        {
+          "flight_id": "KE1216",
+          "scheduled_at": "2026-12-22T14:40:00+09:00",
+          "estimated_at": "2026-12-22T15:16:00+09:00",
+          "status": "출발",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013541848"
+        },
+        {
+          "flight_id": "ZE214",
+          "scheduled_at": "2026-12-22T14:45:00+09:00",
+          "estimated_at": "2026-12-22T15:05:00+09:00",
+          "status": "출발",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013423713"
+        },
+        {
+          "flight_id": "TW906",
+          "scheduled_at": "2026-12-22T14:55:00+09:00",
+          "estimated_at": "2026-12-22T15:12:00+09:00",
+          "status": "출발",
+          "destination_iata": "KWJ",
+          "destination_name": "광주",
+          "source_flight_id": "0000000000000013383041"
+        },
+        {
+          "flight_id": "TW834",
+          "scheduled_at": "2026-12-22T14:55:00+09:00",
+          "estimated_at": "2026-12-22T15:08:00+09:00",
+          "status": "출발",
+          "destination_iata": "CJJ",
+          "destination_name": "청주",
+          "source_flight_id": "0000000000000013377421"
+        },
+        {
+          "flight_id": "KE5224",
+          "scheduled_at": "2026-12-22T15:00:00+09:00",
+          "estimated_at": "2026-12-22T15:18:00+09:00",
+          "status": "출발",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013353901"
+        },
+        {
+          "flight_id": "LJ2780",
+          "scheduled_at": "2026-12-22T15:00:00+09:00",
+          "estimated_at": "2026-12-22T15:18:00+09:00",
+          "status": "출발",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013353901"
+        },
+        {
+          "flight_id": "TW720",
+          "scheduled_at": "2026-12-22T15:00:00+09:00",
+          "estimated_at": "2026-12-22T15:25:00+09:00",
+          "status": "출발",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013368973"
+        },
+        {
+          "flight_id": "KE1224",
+          "scheduled_at": "2026-12-22T15:10:00+09:00",
+          "estimated_at": "2026-12-22T15:10:00+09:00",
+          "status": "지연",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013473459"
+        },
+        {
+          "flight_id": "KE1622",
+          "scheduled_at": "2026-12-22T15:15:00+09:00",
+          "estimated_at": "2026-12-22T15:15:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "KWJ",
+          "destination_name": "광주",
+          "source_flight_id": "0000000000000013471573"
+        },
+        {
+          "flight_id": "TW718",
+          "scheduled_at": "2026-12-22T15:15:00+09:00",
+          "estimated_at": "2026-12-22T15:15:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013368225"
+        },
+        {
+          "flight_id": "KE1576",
+          "scheduled_at": "2026-12-22T15:30:00+09:00",
+          "estimated_at": "2026-12-22T15:30:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "TAE",
+          "destination_name": "대구",
+          "source_flight_id": "0000000000000013486029"
+        },
+        {
+          "flight_id": "KE1640",
+          "scheduled_at": "2026-12-22T15:30:00+09:00",
+          "estimated_at": "2026-12-22T15:30:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "RSU",
+          "destination_name": "여수",
+          "source_flight_id": "0000000000000013569673"
+        },
+        {
+          "flight_id": "7C510",
+          "scheduled_at": "2026-12-22T15:35:00+09:00",
+          "estimated_at": "2026-12-22T15:35:00+09:00",
+          "status": "마감예정",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013448907"
+        },
+        {
+          "flight_id": "LJ3754",
+          "scheduled_at": "2026-12-22T15:45:00+09:00",
+          "estimated_at": "2026-12-22T15:45:00+09:00",
+          "status": "지연",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013560300"
+        },
+        {
+          "flight_id": "BX8792",
+          "scheduled_at": "2026-12-22T15:45:00+09:00",
+          "estimated_at": "2026-12-22T15:45:00+09:00",
+          "status": "지연",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013560300"
+        },
+        {
+          "flight_id": "LJ7048",
+          "scheduled_at": "2026-12-22T15:50:00+09:00",
+          "estimated_at": "2026-12-22T15:50:00+09:00",
+          "status": "지연",
+          "destination_iata": "KPO",
+          "destination_name": "포항/포항경주",
+          "source_flight_id": "0000000000000013360947"
+        },
+        {
+          "flight_id": "KE5214",
+          "scheduled_at": "2026-12-22T15:50:00+09:00",
+          "estimated_at": "2026-12-22T15:50:00+09:00",
+          "status": "지연",
+          "destination_iata": "KPO",
+          "destination_name": "포항/포항경주",
+          "source_flight_id": "0000000000000013360947"
+        },
+        {
+          "flight_id": "KE5192",
+          "scheduled_at": "2026-12-22T16:00:00+09:00",
+          "estimated_at": "2026-12-22T16:00:00+09:00",
+          "status": "수속중",
+          "destination_iata": "RSU",
+          "destination_name": "여수",
+          "source_flight_id": "0000000000000013349029"
+        },
+        {
+          "flight_id": "LJ7918",
+          "scheduled_at": "2026-12-22T16:00:00+09:00",
+          "estimated_at": "2026-12-22T16:00:00+09:00",
+          "status": "수속중",
+          "destination_iata": "RSU",
+          "destination_name": "여수",
+          "source_flight_id": "0000000000000013349029"
+        },
+        {
+          "flight_id": "KE1228",
+          "scheduled_at": "2026-12-22T16:05:00+09:00",
+          "estimated_at": "2026-12-22T16:05:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013542252"
+        },
+        {
+          "flight_id": "RS6356",
+          "scheduled_at": "2026-12-22T16:05:00+09:00",
+          "estimated_at": "2026-12-22T16:05:00+09:00",
+          "status": "지연",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013535964"
+        },
+        {
+          "flight_id": "TW862",
+          "scheduled_at": "2026-12-22T16:10:00+09:00",
+          "estimated_at": "2026-12-22T16:10:00+09:00",
+          "status": "지연",
+          "destination_iata": "CJJ",
+          "destination_name": "청주",
+          "source_flight_id": "0000000000000013380885"
+        },
+        {
+          "flight_id": "LJ3806",
+          "scheduled_at": "2026-12-22T16:15:00+09:00",
+          "estimated_at": "2026-12-22T16:15:00+09:00",
+          "status": "지연",
+          "destination_iata": "USN",
+          "destination_name": "울산",
+          "source_flight_id": "0000000000000013517073"
+        },
+        {
+          "flight_id": "KE1236",
+          "scheduled_at": "2026-12-22T16:15:00+09:00",
+          "estimated_at": "2026-12-22T16:15:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013473873"
+        },
+        {
+          "flight_id": "BX8160",
+          "scheduled_at": "2026-12-22T16:15:00+09:00",
+          "estimated_at": "2026-12-22T16:15:00+09:00",
+          "status": "지연",
+          "destination_iata": "USN",
+          "destination_name": "울산",
+          "source_flight_id": "0000000000000013517073"
+        },
+        {
+          "flight_id": "7C156",
+          "scheduled_at": "2026-12-22T16:20:00+09:00",
+          "estimated_at": "2026-12-22T16:20:00+09:00",
+          "status": "수속중",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013445029"
+        },
+        {
+          "flight_id": "KE1542",
+          "scheduled_at": "2026-12-22T16:20:00+09:00",
+          "estimated_at": "2026-12-22T16:20:00+09:00",
+          "status": "수속중",
+          "destination_iata": "PUS",
+          "destination_name": "부산/김해",
+          "source_flight_id": "0000000000000013483345"
+        },
+        {
+          "flight_id": "RF610",
+          "scheduled_at": "2026-12-22T16:20:00+09:00",
+          "estimated_at": "2026-12-22T16:20:00+09:00",
+          "status": "수속중",
+          "destination_iata": "CJJ",
+          "destination_name": "청주",
+          "source_flight_id": "0000000000000013290599"
+        },
+        {
+          "flight_id": "KE1726",
+          "scheduled_at": "2026-12-22T16:25:00+09:00",
+          "estimated_at": "2026-12-22T16:25:00+09:00",
+          "status": "탑승구 변경",
+          "destination_iata": "CJJ",
+          "destination_name": "청주",
+          "source_flight_id": "0000000000000013335009"
+        },
+        {
+          "flight_id": "LJ7586",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "지연",
+          "destination_iata": "TAE",
+          "destination_name": "대구",
+          "source_flight_id": "0000000000000013569111"
+        },
+        {
+          "flight_id": "7C126",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "수속중",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013566190"
+        },
+        {
+          "flight_id": "TW722",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "수속중",
+          "destination_iata": "GMP",
+          "destination_name": "서울/김포",
+          "source_flight_id": "0000000000000013369521"
+        },
+        {
+          "flight_id": "KE5246",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "지연",
+          "destination_iata": "TAE",
+          "destination_name": "대구",
+          "source_flight_id": "0000000000000013569111"
+        }
+      ],
+      "schedule_in_departure_window": [],
+      "parking": {
+        "capacity": 2783,
+        "occupied": 2721,
+        "available": 62,
+        "occupancy_ratio": 0.977722,
+        "facilities": [
+          {
+            "name": "P1주차장",
+            "occupied": 1519,
+            "capacity": 1563,
+            "entries": 3162,
+            "exits": 2282
+          },
+          {
+            "name": "P2장기주차장",
+            "occupied": 470,
+            "capacity": 488,
+            "entries": 334,
+            "exits": 98
+          },
+          {
+            "name": "화물주차장",
+            "occupied": 732,
+            "capacity": 732,
+            "entries": 1362,
+            "exits": 1119
+          }
+        ],
+        "provider_congestion": {
+          "capacity": 2783,
+          "occupied": 2721,
+          "facilities": [
+            {
+              "name": "P1주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "97.18%",
+              "provider_degree_percent": 97.18,
+              "occupied": 1519,
+              "capacity": 1563
+            },
+            {
+              "name": "P2장기주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "96.31%",
+              "provider_degree_percent": 96.31,
+              "occupied": 470,
+              "capacity": 488
+            },
+            {
+              "name": "화물주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 732,
+              "capacity": 732
+            }
+          ]
+        },
+        "realtime_minus_congestion_occupied": 0
+      },
+      "weather": {
+        "observed_at": "2026-12-22T06:00:00+00:00",
+        "metar": null,
+        "temperature_c": 10.0,
+        "dewpoint_c": 2.0,
+        "qnh_hpa": 1029.0,
+        "wind_direction_deg": 40.0,
+        "wind_speed": 5.0,
+        "wind_gust": null,
+        "visibility_m": 10000.0,
+        "present_weather": null
+      },
+      "weather_warnings": [],
+      "calendar": {
+        "local_date": "2026-12-22",
+        "weekday_iso": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "is_holiday": false,
+        "holiday_name": null,
+        "season": "winter",
+        "holiday_calendar_version": "kr-official-2026-v1"
+      },
+      "source_timestamps": {
+        "process_time": "2026-12-22T15:30:00+09:00",
+        "congestion": "2026-12-22T15:30:00+09:00",
+        "parking": "2026-12-22T15:31:03+09:00",
+        "parking_congestion": "2026-12-22T15:31:03+09:00",
+        "flight_status": "2026-12-22T15:31:09+09:00",
+        "weather": "2026-12-22T06:00:00+00:00"
+      },
+      "source_status": {
+        "process_time": "OK",
+        "congestion": "OK",
+        "flight_status": "OK",
+        "flight_schedule": "ERROR",
+        "parking": "OK",
+        "parking_congestion": "OK",
+        "weather": "DUPLICATE",
+        "weather_warning": "DUPLICATE"
+      },
+      "missing_sections": [
+        "flight_schedule"
+      ],
+      "quality_status": "PARTIAL",
+      "record_hash": "2916bba49ab461eb78411b3177578700d3389906f5e73b1b39fcd90637c67ebc"
+    },
+    {
+      "schema_version": "airport-friction-0.1",
+      "timestamp": "2026-12-22T06:31:45.630490+00:00",
+      "airport": {
+        "iata": "PUS",
+        "icao": "RKPK",
+        "name_ko": "김해",
+        "name_en": "Gimhae"
+      },
+      "friction": {
+        "checkin": {
+          "to_identity_seconds": 930,
+          "to_identity_level": 2
+        },
+        "identity": {
+          "to_security_seconds": 188,
+          "to_security_level": 2
+        },
+        "security": {
+          "to_boarding_seconds": 120,
+          "to_boarding_level": 1
+        },
+        "boarding": {
+          "to_departure_seconds": 1265,
+          "to_departure_level": null,
+          "level_reason": "KAC congestion publishes three stages; no fourth-stage congestion level"
+        },
+        "provider_stage_d_seconds": 1265,
+        "provider_stage_d_mapping": "boarding_to_aircraft_departure",
+        "total_seconds": 1238,
+        "overall_level": 2,
+        "operating": true
+      },
+      "departures_30m": 0,
+      "delayed_departures_30m": 0,
+      "cancelled_departures_30m": 0,
+      "timetable_departures_30m": 0,
+      "timetable_minus_live_departures_30m": 0,
+      "departure_window": {
+        "start": "2026-12-22T15:31:45.630490+09:00",
+        "end": "2026-12-22T16:01:45.630490+09:00"
+      },
+      "flights_in_requested_window": [],
+      "schedule_in_departure_window": [],
+      "parking": {
+        "capacity": 5336,
+        "occupied": 5336,
+        "available": 0,
+        "occupancy_ratio": 1.0,
+        "facilities": [
+          {
+            "name": "P1 여객주차장",
+            "occupied": 2005,
+            "capacity": 2005,
+            "entries": 986,
+            "exits": 517
+          },
+          {
+            "name": "P2 여객주차장",
+            "occupied": 2453,
+            "capacity": 2453,
+            "entries": 945,
+            "exits": 747
+          },
+          {
+            "name": "P3 여객(화물)",
+            "occupied": 878,
+            "capacity": 878,
+            "entries": 714,
+            "exits": 528
+          }
+        ],
+        "provider_congestion": {
+          "capacity": 5336,
+          "occupied": 5336,
+          "facilities": [
+            {
+              "name": "P1 여객주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 2005,
+              "capacity": 2005
+            },
+            {
+              "name": "P2 여객주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 2453,
+              "capacity": 2453
+            },
+            {
+              "name": "P3 여객(화물)",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 878,
+              "capacity": 878
+            }
+          ]
+        },
+        "realtime_minus_congestion_occupied": 0
+      },
+      "weather": {
+        "observed_at": "2026-12-22T06:00:00+00:00",
+        "metar": null,
+        "temperature_c": 8.0,
+        "dewpoint_c": -5.0,
+        "qnh_hpa": 1029.0,
+        "wind_direction_deg": 320.0,
+        "wind_speed": 4.0,
+        "wind_gust": null,
+        "visibility_m": null,
+        "present_weather": null
+      },
+      "weather_warnings": [],
+      "calendar": {
+        "local_date": "2026-12-22",
+        "weekday_iso": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "is_holiday": false,
+        "holiday_name": null,
+        "season": "winter",
+        "holiday_calendar_version": "kr-official-2026-v1"
+      },
+      "source_timestamps": {
+        "process_time": "2026-12-22T15:30:00+09:00",
+        "congestion": "2026-12-22T15:30:00+09:00",
+        "parking": "2026-12-22T15:31:03+09:00",
+        "parking_congestion": "2026-12-22T15:31:03+09:00",
+        "weather": "2026-12-22T06:00:00+00:00"
+      },
+      "source_status": {
+        "process_time": "OK",
+        "congestion": "OK",
+        "flight_status": "ERROR",
+        "flight_schedule": "ERROR",
+        "parking": "OK",
+        "parking_congestion": "OK",
+        "weather": "OK",
+        "weather_warning": "DUPLICATE"
+      },
+      "missing_sections": [
+        "flight_schedule",
+        "flight_status"
+      ],
+      "quality_status": "PARTIAL",
+      "record_hash": "d1d69ec4046591a17db7faed3bb0b3c971a745f132ca15dba1bb51607bee20e9"
+    },
+    {
+      "schema_version": "airport-friction-0.1",
+      "timestamp": "2026-12-22T06:31:45.630490+00:00",
+      "airport": {
+        "iata": "CJJ",
+        "icao": "RKTU",
+        "name_ko": "청주",
+        "name_en": "Cheongju"
+      },
+      "friction": {
+        "checkin": {
+          "to_identity_seconds": 976,
+          "to_identity_level": 1
+        },
+        "identity": {
+          "to_security_seconds": 341,
+          "to_security_level": 3
+        },
+        "security": {
+          "to_boarding_seconds": 180,
+          "to_boarding_level": 1
+        },
+        "boarding": {
+          "to_departure_seconds": 1200,
+          "to_departure_level": null,
+          "level_reason": "KAC congestion publishes three stages; no fourth-stage congestion level"
+        },
+        "provider_stage_d_seconds": 1200,
+        "provider_stage_d_mapping": "boarding_to_aircraft_departure",
+        "total_seconds": 1497,
+        "overall_level": 2,
+        "operating": true
+      },
+      "departures_30m": 1,
+      "delayed_departures_30m": 0,
+      "cancelled_departures_30m": 0,
+      "timetable_departures_30m": 0,
+      "timetable_minus_live_departures_30m": -1,
+      "departure_window": {
+        "start": "2026-12-22T15:31:45.630490+09:00",
+        "end": "2026-12-22T16:01:45.630490+09:00"
+      },
+      "flights_in_requested_window": [
+        {
+          "flight_id": "LJ7487",
+          "scheduled_at": "2026-12-22T15:55:00+09:00",
+          "estimated_at": "2026-12-22T15:55:00+09:00",
+          "status": "탑승장 입장",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013355541"
+        },
+        {
+          "flight_id": "KE1719",
+          "scheduled_at": "2026-12-22T16:30:00+09:00",
+          "estimated_at": "2026-12-22T16:30:00+09:00",
+          "status": "수속중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013333979"
+        }
+      ],
+      "schedule_in_departure_window": [],
+      "parking": {
+        "capacity": 5177,
+        "occupied": 4777,
+        "available": 400,
+        "occupancy_ratio": 0.922735,
+        "facilities": [
+          {
+            "name": "여객 제1주차장",
+            "occupied": 2203,
+            "capacity": 2203,
+            "entries": 1135,
+            "exits": 766
+          },
+          {
+            "name": "여객 제2주차장",
+            "occupied": 1582,
+            "capacity": 1703,
+            "entries": 692,
+            "exits": 391
+          },
+          {
+            "name": "여객 제3주차장",
+            "occupied": 806,
+            "capacity": 808,
+            "entries": 292,
+            "exits": 131
+          },
+          {
+            "name": "여객 제4주차장",
+            "occupied": 186,
+            "capacity": 463,
+            "entries": 157,
+            "exits": 112
+          }
+        ],
+        "provider_congestion": {
+          "capacity": 5177,
+          "occupied": 4777,
+          "facilities": [
+            {
+              "name": "여객 제1주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 2203,
+              "capacity": 2203
+            },
+            {
+              "name": "여객 제2주차장",
+              "provider_level": "혼잡",
+              "provider_degree_raw": "92.89%",
+              "provider_degree_percent": 92.89,
+              "occupied": 1582,
+              "capacity": 1703
+            },
+            {
+              "name": "여객 제3주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "99.75%",
+              "provider_degree_percent": 99.75,
+              "occupied": 806,
+              "capacity": 808
+            },
+            {
+              "name": "여객 제4주차장",
+              "provider_level": "원활",
+              "provider_degree_raw": "40.17%",
+              "provider_degree_percent": 40.17,
+              "occupied": 186,
+              "capacity": 463
+            }
+          ]
+        },
+        "realtime_minus_congestion_occupied": 0
+      },
+      "weather": {
+        "observed_at": "2026-12-22T06:00:00+00:00",
+        "metar": null,
+        "temperature_c": 7.0,
+        "dewpoint_c": -3.0,
+        "qnh_hpa": 1029.0,
+        "wind_direction_deg": 270.0,
+        "wind_speed": 4.0,
+        "wind_gust": null,
+        "visibility_m": 10000.0,
+        "present_weather": null
+      },
+      "weather_warnings": [],
+      "calendar": {
+        "local_date": "2026-12-22",
+        "weekday_iso": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "is_holiday": false,
+        "holiday_name": null,
+        "season": "winter",
+        "holiday_calendar_version": "kr-official-2026-v1"
+      },
+      "source_timestamps": {
+        "process_time": "2026-12-22T15:30:00+09:00",
+        "congestion": "2026-12-22T15:30:00+09:00",
+        "parking": "2026-12-22T15:31:04+09:00",
+        "parking_congestion": "2026-12-22T15:31:04+09:00",
+        "flight_status": "2026-12-22T15:32:08+09:00",
+        "weather": "2026-12-22T06:00:00+00:00"
+      },
+      "source_status": {
+        "process_time": "OK",
+        "congestion": "OK",
+        "flight_status": "OK",
+        "flight_schedule": "ERROR",
+        "parking": "OK",
+        "parking_congestion": "OK",
+        "weather": "OK",
+        "weather_warning": "DUPLICATE"
+      },
+      "missing_sections": [
+        "flight_schedule"
+      ],
+      "quality_status": "PARTIAL",
+      "record_hash": "890b0a53c808d43f17b4f6458375fe94aa08acb3a55802077b2197307014b41d"
+    },
+    {
+      "schema_version": "airport-friction-0.1",
+      "timestamp": "2026-12-22T06:31:45.630490+00:00",
+      "airport": {
+        "iata": "TAE",
+        "icao": "RKTN",
+        "name_ko": "대구",
+        "name_en": "Daegu"
+      },
+      "friction": {
+        "checkin": {
+          "to_identity_seconds": 1956,
+          "to_identity_level": 1
+        },
+        "identity": {
+          "to_security_seconds": 142,
+          "to_security_level": 1
+        },
+        "security": {
+          "to_boarding_seconds": 180,
+          "to_boarding_level": 1
+        },
+        "boarding": {
+          "to_departure_seconds": 1200,
+          "to_departure_level": null,
+          "level_reason": "KAC congestion publishes three stages; no fourth-stage congestion level"
+        },
+        "provider_stage_d_seconds": 1200,
+        "provider_stage_d_mapping": "boarding_to_aircraft_departure",
+        "total_seconds": 2278,
+        "overall_level": 1,
+        "operating": true
+      },
+      "departures_30m": 0,
+      "delayed_departures_30m": 0,
+      "cancelled_departures_30m": 0,
+      "timetable_departures_30m": 0,
+      "timetable_minus_live_departures_30m": 0,
+      "departure_window": {
+        "start": "2026-12-22T15:31:45.630490+09:00",
+        "end": "2026-12-22T16:01:45.630490+09:00"
+      },
+      "flights_in_requested_window": [
+        {
+          "flight_id": "KE1569",
+          "scheduled_at": "2026-12-22T16:10:00+09:00",
+          "estimated_at": "2026-12-22T16:10:00+09:00",
+          "status": "수속중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013544070"
+        },
+        {
+          "flight_id": "7C705",
+          "scheduled_at": "2026-12-22T16:25:00+09:00",
+          "estimated_at": "2026-12-22T16:25:00+09:00",
+          "status": "수속중",
+          "destination_iata": "CJU",
+          "destination_name": "제주",
+          "source_flight_id": "0000000000000013451503"
+        }
+      ],
+      "schedule_in_departure_window": [],
+      "parking": {
+        "capacity": 1374,
+        "occupied": 1164,
+        "available": 210,
+        "occupancy_ratio": 0.847162,
+        "facilities": [
+          {
+            "name": "여객주차장",
+            "occupied": 1151,
+            "capacity": 1361,
+            "entries": 519,
+            "exits": 253
+          },
+          {
+            "name": "화물주차장",
+            "occupied": 13,
+            "capacity": 13,
+            "entries": 45,
+            "exits": 37
+          }
+        ],
+        "provider_congestion": {
+          "capacity": 1374,
+          "occupied": 1164,
+          "facilities": [
+            {
+              "name": "여객주차장",
+              "provider_level": "원활",
+              "provider_degree_raw": "84.57%",
+              "provider_degree_percent": 84.57,
+              "occupied": 1151,
+              "capacity": 1361
+            },
+            {
+              "name": "화물주차장",
+              "provider_level": "만차",
+              "provider_degree_raw": "100%",
+              "provider_degree_percent": 100.0,
+              "occupied": 13,
+              "capacity": 13
+            }
+          ]
+        },
+        "realtime_minus_congestion_occupied": 0
+      },
+      "weather": {
+        "observed_at": "2026-12-22T06:00:00+00:00",
+        "metar": null,
+        "temperature_c": 7.0,
+        "dewpoint_c": -4.0,
+        "qnh_hpa": 1029.0,
+        "wind_direction_deg": 270.0,
+        "wind_speed": 4.0,
+        "wind_gust": null,
+        "visibility_m": null,
+        "present_weather": null
+      },
+      "weather_warnings": [],
+      "calendar": {
+        "local_date": "2026-12-22",
+        "weekday_iso": 2,
+        "weekday_name": "Tuesday",
+        "is_weekend": false,
+        "is_holiday": false,
+        "holiday_name": null,
+        "season": "winter",
+        "holiday_calendar_version": "kr-official-2026-v1"
+      },
+      "source_timestamps": {
+        "process_time": "2026-12-22T15:30:00+09:00",
+        "congestion": "2026-12-22T15:30:00+09:00",
+        "parking": "2026-12-22T15:31:03+09:00",
+        "parking_congestion": "2026-12-22T15:31:03+09:00",
+        "flight_status": "2026-12-22T15:32:05+09:00",
+        "weather": "2026-12-22T06:00:00+00:00"
+      },
+      "source_status": {
+        "process_time": "OK",
+        "congestion": "OK",
+        "flight_status": "OK",
+        "flight_schedule": "ERROR",
+        "parking": "OK",
+        "parking_congestion": "OK",
+        "weather": "OK",
+        "weather_warning": "DUPLICATE"
+      },
+      "missing_sections": [
+        "flight_schedule"
+      ],
+      "quality_status": "PARTIAL",
+      "record_hash": "a50784600c2444f1927ea299d8a22757c0c5a42bfd6749fc90b51b964b7b487b"
+    }
+  ],
+  "summary": {
+    "airports": 5,
+    "sources_due_or_skipped": 22,
+    "sources_succeeded": 16,
+    "sources_partial": 0,
+    "sources_skipped_not_due": 0,
+    "new_payloads": 13,
+    "duplicates": 3,
+    "errors": 6,
+    "gzip_bytes": 11369
+  },
+  "health": {
+    "schedule": {
+      "status": "OK",
+      "cadence_seconds": 900,
+      "previous_run_at": "2026-12-22T06:16:32.311566+00:00",
+      "elapsed_seconds": 913,
+      "late_by_seconds": 13,
+      "missed_intervals": 0
+    },
+    "source_gaps": [
+      {
+        "source_id": "kac_flight_PUS",
+        "status": "STALE",
+        "age_seconds": 2498,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_GMP",
+        "status": "STALE",
+        "age_seconds": 5410,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJU",
+        "status": "STALE",
+        "age_seconds": 8965,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_PUS",
+        "status": "STALE",
+        "age_seconds": 8965,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJJ",
+        "status": "STALE",
+        "age_seconds": 8965,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_TAE",
+        "status": "STALE",
+        "age_seconds": 8965,
+        "cadence_seconds": 900
+      }
+    ],
+    "requests": {
+      "total_retries": 3,
+      "max_latency_ms": 18136,
+      "missing_sections": 38
+    },
+    "storage": {
+      "new_gzip_bytes": 11369,
+      "cumulative_new_gzip_bytes": 92637523,
+      "migration_threshold_bytes": 500000000,
+      "status": "OK"
+    },
+    "workflow": {
+      "failure": false,
+      "reasons": []
+    }
+  },
+  "quota_budget": {
+    "cadence_minutes": 15,
+    "weather_minutes": 30,
+    "services": {
+      "kac_airport_process_time": {
+        "requests_per_run": 2,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 192,
+        "quota_utilization_pct": 3.84,
+        "headroom": 4808
+      },
+      "kac_airport_congestion": {
+        "requests_per_run": 2,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 192,
+        "quota_utilization_pct": 3.84,
+        "headroom": 4808
+      },
+      "kac_parking_realtime_status": {
+        "requests_per_run": 1,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 96,
+        "quota_utilization_pct": 1.92,
+        "headroom": 4904
+      },
+      "kac_parking_congestion": {
+        "requests_per_run": 1,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 96,
+        "quota_utilization_pct": 1.92,
+        "headroom": 4904
+      },
+      "kac_flight_status": {
+        "requests_per_run": 5,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 480,
+        "quota_utilization_pct": 9.6,
+        "headroom": 4520
+      },
+      "kac_flight_schedule": {
+        "requests_per_run": 15,
+        "runs_per_day": 96,
+        "quota": 5000,
+        "requests_per_day": 1440,
+        "quota_utilization_pct": 28.8,
+        "headroom": 3560
+      },
+      "kma_api_hub_combined": {
+        "requests_per_run": 6,
+        "runs_per_day": 48,
+        "quota": 20000,
+        "requests_per_day": 288,
+        "quota_utilization_pct": 1.44,
+        "headroom": 19712
+      }
+    },
+    "totals": {
+      "kac_requests_per_day": 2496,
+      "kma_requests_per_day": 288,
+      "all_requests_per_day": 2784,
+      "requests_60_days": 167040,
+      "requests_90_days": 250560
+    }
+  }
+}
