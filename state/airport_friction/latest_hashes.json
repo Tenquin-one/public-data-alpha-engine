@@ -160,28 +160,77 @@
   "storage": {
     "total_new_gzip_bytes": 92686319
   },
-  "updated_at": "2026-12-22T08:16:18.429951+00:00",
-  "last_run_id": "20261222T081618Z-55177b1a",
-  "last_status": "PARTIAL",
+  "updated_at": "2026-12-22T08:31:41.483080+00:00",
+  "last_run_id": "20261222T083141Z-1873b449",
+  "last_status": "FAILED",
   "last_mode": "LIVE",
   "last_trigger_source": "external_cron_job_org",
   "last_health": {
     "schedule": {
       "status": "OK",
       "cadence_seconds": 900,
-      "previous_run_at": "2026-12-22T08:01:32.593960+00:00",
-      "elapsed_seconds": 886,
-      "late_by_seconds": 0,
+      "previous_run_at": "2026-12-22T08:16:18.429951+00:00",
+      "elapsed_seconds": 923,
+      "late_by_seconds": 23,
       "missed_intervals": 0
     },
-    "source_gaps": [],
+    "source_gaps": [
+      {
+        "source_id": "kac_flight_PUS",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_CJJ",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_TAE",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_GMP",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJU",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_PUS",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJJ",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_TAE",
+        "status": "STALE",
+        "age_seconds": 2725,
+        "cadence_seconds": 900
+      }
+    ],
     "requests": {
-      "total_retries": 2,
-      "max_latency_ms": 17827,
-      "missing_sections": 44
+      "total_retries": 8,
+      "max_latency_ms": 17897,
+      "missing_sections": 85
     },
     "storage": {
-      "new_gzip_bytes": 6390,
+      "new_gzip_bytes": 0,
       "cumulative_new_gzip_bytes": 92686319,
       "migration_threshold_bytes": 500000000,
       "status": "OK"
