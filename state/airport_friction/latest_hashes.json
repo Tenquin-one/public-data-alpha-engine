@@ -129,39 +129,39 @@
       "cadence_seconds": 1800
     },
     "kma_metar_PUS": {
-      "content_hash": "500813b33891c0bfaba5c3ce537fd5f8d40a9eb7d0b58d28dc45b77a9e9fe837",
-      "source_timestamp": "2026-12-30T13:00:00+00:00",
-      "collected_at": "2026-12-30T13:31:19.197151+00:00",
-      "status": "DUPLICATE",
+      "content_hash": "25bc19db4030022883732589b4a6b16eb7b52464180c2e52ddca38f51cd67a53",
+      "source_timestamp": "2026-12-30T14:00:00+00:00",
+      "collected_at": "2026-12-30T14:01:52.140771+00:00",
+      "status": "OK",
       "cadence_seconds": 1800
     },
     "kma_metar_CJJ": {
-      "content_hash": "2f71dc64dfec0b0dbb9b22e809d3476438dbc8a552aedb6e95595c45342e12ac",
-      "source_timestamp": "2026-12-30T13:00:00+00:00",
-      "collected_at": "2026-12-30T13:31:19.197151+00:00",
-      "status": "DUPLICATE",
+      "content_hash": "19bf91cbead90fd5effc30c324309928bb96ee8f5942f28b079c40dcd0b0675c",
+      "source_timestamp": "2026-12-30T14:00:00+00:00",
+      "collected_at": "2026-12-30T14:01:52.140771+00:00",
+      "status": "OK",
       "cadence_seconds": 1800
     },
     "kma_metar_TAE": {
-      "content_hash": "c7b260d3a5013ad456a24ad46e32fde8c0b6f836faae3f3c560895ef22d4fd43",
-      "source_timestamp": "2026-12-30T13:00:00+00:00",
-      "collected_at": "2026-12-30T13:31:19.197151+00:00",
-      "status": "DUPLICATE",
+      "content_hash": "de9e9f0ad8b919db24c0f5215a3cfd173b33760809c18124a03e42acdb444bea",
+      "source_timestamp": "2026-12-30T14:00:00+00:00",
+      "collected_at": "2026-12-30T14:01:52.140771+00:00",
+      "status": "OK",
       "cadence_seconds": 1800
     },
     "kma_airport_warning": {
       "content_hash": "b334cfd585b1eef567b9afe78817622aab8e3761d568adf819951aa4333c60dc",
       "source_timestamp": null,
-      "collected_at": "2026-12-30T13:31:19.197151+00:00",
+      "collected_at": "2026-12-30T14:01:52.140771+00:00",
       "status": "DUPLICATE",
       "cadence_seconds": 1800
     }
   },
   "storage": {
-    "total_new_gzip_bytes": 98028606
+    "total_new_gzip_bytes": 98032211
   },
-  "updated_at": "2026-12-30T13:46:22.104188+00:00",
-  "last_run_id": "20261230T134622Z-945af6e1",
+  "updated_at": "2026-12-30T14:01:52.140771+00:00",
+  "last_run_id": "20261230T140152Z-2aec8061",
   "last_status": "PARTIAL",
   "last_mode": "LIVE",
   "last_trigger_source": "external_cron_job_org",
@@ -169,20 +169,51 @@
     "schedule": {
       "status": "OK",
       "cadence_seconds": 900,
-      "previous_run_at": "2026-12-30T13:31:19.197151+00:00",
-      "elapsed_seconds": 903,
-      "late_by_seconds": 3,
+      "previous_run_at": "2026-12-30T13:46:22.104188+00:00",
+      "elapsed_seconds": 930,
+      "late_by_seconds": 30,
       "missed_intervals": 0
     },
-    "source_gaps": [],
+    "source_gaps": [
+      {
+        "source_id": "kac_flight_schedule_GMP",
+        "status": "STALE",
+        "age_seconds": 2733,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJU",
+        "status": "STALE",
+        "age_seconds": 2733,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_PUS",
+        "status": "STALE",
+        "age_seconds": 2733,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_CJJ",
+        "status": "STALE",
+        "age_seconds": 2733,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_schedule_TAE",
+        "status": "STALE",
+        "age_seconds": 2733,
+        "cadence_seconds": 900
+      }
+    ],
     "requests": {
-      "total_retries": 2,
-      "max_latency_ms": 18366,
-      "missing_sections": 45
+      "total_retries": 4,
+      "max_latency_ms": 18176,
+      "missing_sections": 75
     },
     "storage": {
-      "new_gzip_bytes": 4213,
-      "cumulative_new_gzip_bytes": 98028606,
+      "new_gzip_bytes": 3605,
+      "cumulative_new_gzip_bytes": 98032211,
       "migration_threshold_bytes": 500000000,
       "status": "OK"
     },
