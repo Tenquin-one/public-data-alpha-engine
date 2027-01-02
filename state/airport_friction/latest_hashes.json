@@ -160,65 +160,77 @@
   "storage": {
     "total_new_gzip_bytes": 99826033
   },
-  "updated_at": "2027-01-02T11:31:38.154327+00:00",
-  "last_run_id": "20270102T113138Z-e3eca7c3",
-  "last_status": "PARTIAL",
+  "updated_at": "2027-01-02T11:46:13.854225+00:00",
+  "last_run_id": "20270102T114613Z-025e5b2e",
+  "last_status": "FAILED",
   "last_mode": "LIVE",
   "last_trigger_source": "external_cron_job_org",
   "last_health": {
     "schedule": {
       "status": "OK",
       "cadence_seconds": 900,
-      "previous_run_at": "2027-01-02T11:16:16.346937+00:00",
-      "elapsed_seconds": 922,
-      "late_by_seconds": 22,
+      "previous_run_at": "2027-01-02T11:31:38.154327+00:00",
+      "elapsed_seconds": 876,
+      "late_by_seconds": 0,
       "missed_intervals": 0
     },
     "source_gaps": [
       {
         "source_id": "kac_flight_PUS",
         "status": "STALE",
-        "age_seconds": 5397,
+        "age_seconds": 6272,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_CJJ",
+        "status": "STALE",
+        "age_seconds": 2678,
+        "cadence_seconds": 900
+      },
+      {
+        "source_id": "kac_flight_TAE",
+        "status": "STALE",
+        "age_seconds": 2678,
         "cadence_seconds": 900
       },
       {
         "source_id": "kac_flight_schedule_GMP",
         "status": "STALE",
-        "age_seconds": 5397,
+        "age_seconds": 6272,
         "cadence_seconds": 900
       },
       {
         "source_id": "kac_flight_schedule_CJU",
         "status": "STALE",
-        "age_seconds": 53998,
+        "age_seconds": 54874,
         "cadence_seconds": 900
       },
       {
         "source_id": "kac_flight_schedule_PUS",
         "status": "STALE",
-        "age_seconds": 5397,
+        "age_seconds": 6272,
         "cadence_seconds": 900
       },
       {
         "source_id": "kac_flight_schedule_CJJ",
         "status": "STALE",
-        "age_seconds": 5397,
+        "age_seconds": 6272,
         "cadence_seconds": 900
       },
       {
         "source_id": "kac_flight_schedule_TAE",
         "status": "STALE",
-        "age_seconds": 5397,
+        "age_seconds": 6272,
         "cadence_seconds": 900
       }
     ],
     "requests": {
-      "total_retries": 3,
-      "max_latency_ms": 18389,
-      "missing_sections": 47
+      "total_retries": 2,
+      "max_latency_ms": 17191,
+      "missing_sections": 71
     },
     "storage": {
-      "new_gzip_bytes": 5174,
+      "new_gzip_bytes": 0,
       "cumulative_new_gzip_bytes": 99826033,
       "migration_threshold_bytes": 500000000,
       "status": "OK"
